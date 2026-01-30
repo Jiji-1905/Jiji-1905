@@ -5,13 +5,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jiji-1905&label=Profile%20views&color=0e75b6&style=flat" alt="jiji-1905" /> </p>
 
-- 💬 Ask me about **Data Analyst with a strong foundation in Python, SQL, Power BI, Tableau, and Machine Learning. Passionate about data-driven decision-making and building real-world analytics projects.**
+- **Data Analyst with a strong foundation in Python, SQL, Power BI, Tableau, and Machine Learning. Passionate about data-driven decision-making and building real-world analytics projects.**
 
-- 📫 How to reach me **jiji.m1905@gmail.com**
+- 📫 How to reach me : **jiji.m1905@gmail.com**
 
-- 📄 Resume [https://drive.google.com/file/d/1ojwh3TeUJfitPNpWXhv7t27ORht3sdGs/view?usp=drive_link](https://drive.google.com/file/d/1ojwh3TeUJfitPNpWXhv7t27ORht3sdGs/view?usp=drive_link)
+- 📄 Resume : [https://drive.google.com/file/d/1ojwh3TeUJfitPNpWXhv7t27ORht3sdGs/view?usp=drive_link](https://drive.google.com/file/d/1ojwh3TeUJfitPNpWXhv7t27ORht3sdGs/view?usp=drive_link)
 
-- ⚡ Fun fact **I trust data more than guesses—and yes, I check it twice.**
+- ⚡ Fun fact : **I trust data more than guesses—and yes, I check it twice.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -21,7 +21,8 @@
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
 
-<h3 align="left">GitHub Stats:</h3>
+<h3 align="center">GitHub Stats:</h3>
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jiji-1905&theme=tokyonight" />
 </p>
@@ -39,8 +40,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,sql,azure,git" />
 </p>
-
-
 
 
 
