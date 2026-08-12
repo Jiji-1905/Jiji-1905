@@ -7,7 +7,7 @@
 
 - **Data Analyst with a strong foundation in Python, SQL, Power BI, Tableau, and Machine Learning. Passionate about data-driven decision-making and building real-world analytics projects.**
 
-- 📫 How to reach me : **jiji.m1905@gmail.com**
+- 📫 How to reach me : **jijibabu2026@gmail.com**
 
 - 📄 Resume : [https://drive.google.com/file/d/1ojwh3TeUJfitPNpWXhv7t27ORht3sdGs/view?usp=drive_link](https://drive.google.com/file/d/1ojwh3TeUJfitPNpWXhv7t27ORht3sdGs/view?usp=drive_link)
 
