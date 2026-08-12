@@ -9,7 +9,7 @@
 
 - 📫 How to reach me : **jijibabu2026@gmail.com**
 
-- 📄 Resume : [https://drive.google.com/file/d/1ojwh3TeUJfitPNpWXhv7t27ORht3sdGs/view?usp=drive_link](https://drive.google.com/file/d/1ojwh3TeUJfitPNpWXhv7t27ORht3sdGs/view?usp=drive_link)
+- 📄 Resume : https://drive.google.com/file/d/1TDbQeYcLX_fa-Fyibi-1BOA2pfqkb_yM/view?usp=drive_link
 
 - ⚡ Fun fact : **I trust data more than guesses—and yes, I check it twice.**
 
